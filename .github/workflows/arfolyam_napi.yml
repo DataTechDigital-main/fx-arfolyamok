@@ -1,0 +1,40 @@
+name: Arfolyam-napi
+# Napi részvény-, ETF- és makro-árfolyam a gepi/ alá (lista: scripts/lista.csv); pénteken OpenInsider is.
+# Nyilvános repó: az Actions ingyenes.
+on:
+  schedule:
+    - cron: "0 5 * * 2-6"     # K–Szo 05:00 UTC: az előző kereskedési nap zárt bárjai
+    - cron: "0 14 * * 5"      # P 14:00 UTC: a csütörtöki záróig, OpenInsiderrel
+  push:
+    branches: [main]
+    paths:
+      - scripts/arfolyam_letolt.py
+      - scripts/lista.csv
+      - .github/workflows/arfolyam_napi.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: arfolyam-napi
+  cancel-in-progress: false
+jobs:
+  letoltes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Letöltés
+        run: |
+          if [ "$(date -u +%u)" = "5" ]; then python3 scripts/arfolyam_letolt.py --bennfentes; else python3 scripts/arfolyam_letolt.py; fi
+      - name: Commit és push
+        run: |
+          git config user.name "arfolyam-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add gepi/
+          if git diff --cached --quiet; then echo "nincs új adat"; exit 0; fi
+          git commit -q -m "gepi: napi árfolyam $(date -u '+%F %H:%M') (GitHub Actions)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
