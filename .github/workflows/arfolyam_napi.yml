@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: "0 5 * * 2-6"     # K–Szo 05:00 UTC: az előző kereskedési nap zárt bárjai
     - cron: "0 14 * * 5"      # P 14:00 UTC: a csütörtöki záróig, OpenInsiderrel
+    - cron: "40 21 * * 1-5"   # H–P 21:40 UTC: a napi USA-záró aznap (tartalék, ha a reggeli ütemezés kimarad)
   push:
     branches: [main]
     paths:
