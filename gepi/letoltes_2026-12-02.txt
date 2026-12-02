@@ -40,7 +40,7 @@ AR IBKR (IBKR, nasdaq): 261 sor, utolsó 2026-12-01 záró 76.0000  [előtte: ya
 AR ING (INGA.AS, stockanalysis): 50 sor, utolsó 2026-12-02 záró 27.8500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR INTC (INTC, nasdaq): 261 sor, utolsó 2026-12-01 záró 62.5400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR ISP (ISP.MI, stockanalysis): 50 sor, utolsó 2026-12-02 záró 5.8100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR JEDI (JEDI.DE, stockanalysis): 50 sor, utolsó 2026-12-01 záró 64.1400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR JEDI (JEDI.DE, stockanalysis): 51 sor, utolsó 2026-12-02 záró 64.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR KHC (KHC, nasdaq): 261 sor, utolsó 2026-12-01 záró 24.8100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR KIOXIA (285A.T, stockanalysis): 50 sor, utolsó 2026-12-02 záró 9644.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR KLAR (KLAR, nasdaq): 261 sor, utolsó 2026-12-01 záró 14.0100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
@@ -49,10 +49,10 @@ ISMÉTLŐDŐ LAC (nasdaq): ismétlődő OHLC (1): 2026-10-09 → pótolva (stock
 AR LAC (LAC, nasdaq): 261 sor, utolsó 2026-12-01 záró 1.3900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 ISMÉTLŐDŐ LAR (nasdaq): ismétlődő OHLC (1): 2026-05-15 → kihagyva
 AR LAR (LAR, nasdaq): 260 sor, utolsó 2026-12-01 záró 3.5700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR LDO (LDO.MI, stockanalysis): 50 sor, utolsó 2026-12-02 záró 52.6600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR LDO (LDO.MI, stockanalysis): 50 sor, utolsó 2026-12-02 záró 52.9900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR LLY (LLY, nasdaq): 261 sor, utolsó 2026-12-01 záró 1376.9400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR LUNR (LUNR, nasdaq): 261 sor, utolsó 2026-12-01 záró 11.4200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR MC (MC.PA, stockanalysis): 51 sor, utolsó 2026-12-02 záró 397.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR MC (MC.PA, stockanalysis): 50 sor, utolsó 2026-12-02 záró 397.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR META (META, nasdaq): 261 sor, utolsó 2026-12-01 záró 647.9700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR MOL (MOL.BD, stockanalysis): 50 sor, utolsó 2026-12-01 záró 4700.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR MP (MP, nasdaq): 261 sor, utolsó 2026-12-01 záró 39.2300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
@@ -60,7 +60,7 @@ AR MSTR (MSTR, nasdaq): 261 sor, utolsó 2026-12-01 záró 85.3900  [előtte: ya
 AR MTEL (MTELEKOM.BD, stockanalysis): 50 sor, utolsó 2026-12-01 záró 2912.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR MU (MU, nasdaq): 261 sor, utolsó 2026-12-01 záró 731.5800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR NCLH (NCLH, nasdaq): 261 sor, utolsó 2026-12-01 záró 19.0500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR NDA (NDA-FI.HE, stockanalysis): 50 sor, utolsó 2026-12-02 záró 16.3150  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR NDA (NDA-FI.HE, stockanalysis): 50 sor, utolsó 2026-12-02 záró 16.4100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR NEM (NEM, nasdaq): 261 sor, utolsó 2026-12-01 záró 106.0700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR NLOP (NLOP, nasdaq): 261 sor, utolsó 2026-12-01 záró 7.2000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR NLY (NLY, nasdaq): 261 sor, utolsó 2026-12-01 záró 17.6100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
@@ -120,4 +120,4 @@ SZEKTOR EXV2 (EXV2.DE, stockanalysis): 50 sor, utolsó 2026-12-02
 MAKRO MBB (MBB, nasdaq): 261 sor, utolsó 2026-12-01 záró 90.5900
 MAKRO IEF (IEF, nasdaq): 261 sor, utolsó 2026-12-01 záró 90.5200
 MAKRO IEI (IEI, nasdaq): 261 sor, utolsó 2026-12-01 záró 114.0900
-MAKRO MOVE (^MOVE, cnbc (2026-12-01)): 1 sor, utolsó 2026-12-01 záró 90.5500
+MAKRO MOVE (^MOVE, cnbc (2026-12-02T12:02:00.000-0500)): 1 sor, utolsó 2026-12-02 záró 91.3600
