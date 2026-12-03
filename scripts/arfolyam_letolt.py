@@ -140,12 +140,16 @@ SA_TOZSDE = {".DE": "etr", ".PA": "epa", ".AS": "ams", ".VI": "vie", ".BD": "bud
              ".SS": "sha", ".T": "tyo"}   # F132 (11-07): sha/688825 (CXMT), tyo/285A (Kioxia) — a 10-20-i jelentés címei
 
 
+SA_ALIAS = {"RICHT.BD": "RICHTER"}   # Yahoo-szimbólum → stockanalysis-ticker, ahol eltér
+
+
 def stockanalysis(sym, lapok=6):
     """Tartalék: a stockanalysis history-lap HTML-táblája, lapozva (lapon ~50 sor; 6 lap ≈ 1 év)."""
     if "." in sym:
         alap, ut = sym.rsplit(".", 1)
         if ut == "HE":  # Helsinki: Yahoo NDA-FI.HE ↔ stockanalysis hel/NDA.FI (2026-10-15)
             alap = alap.replace("-", ".")
+        alap = SA_ALIAS.get(sym, alap)  # 2026-12-03: Yahoo RICHT.BD ↔ stockanalysis bud/RICHTER
         url = f"https://stockanalysis.com/quote/{SA_TOZSDE['.' + ut]}/{alap}/history/"
     else:
         url = f"https://stockanalysis.com/stocks/{sym.lower()}/history/"
