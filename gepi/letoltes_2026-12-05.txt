@@ -5,7 +5,7 @@ ISMÉTLŐDŐ AEM (nasdaq): ismétlődő OHLC (2): 2025-12-24 → kihagyva; 2026-
 AR AEM (AEM, nasdaq): 260 sor, utolsó 2026-12-04 záró 182.7100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR AGNC (AGNC, nasdaq): 261 sor, utolsó 2026-12-04 záró 7.8800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR ALB (ALB, nasdaq): 261 sor, utolsó 2026-12-04 záró 84.7600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR AMIXA (AMIXA.BD, stockanalysis): 50 sor, utolsó 2026-12-03 záró 183.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR AMIXA (AMIXA.BD, stockanalysis): 50 sor, utolsó 2026-12-04 záró 180.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR AMZN (AMZN, nasdaq): 261 sor, utolsó 2026-12-04 záró 254.5200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR ANY (ANY.BD, stockanalysis): 50 sor, utolsó 2026-12-04 záró 5880.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR ASML (ASML, nasdaq): 261 sor, utolsó 2026-12-04 záró 1323.3500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
@@ -32,7 +32,7 @@ AR FIG (FIG, nasdaq): 261 sor, utolsó 2026-12-04 záró 17.7000  [előtte: yaho
 AR GOLD (GOLD.PA): HIBA yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | stockanalysis: 404 Client Error: Not Found for url: https://stockanalysis.com/quote/epa/GOLD/history/ | stooq: stooq gold.fr: nem CSV (JS-kihívás / HTML: '<!DOCTYPE html><html><head><meta charset')
 AR GOOG (GOOG, nasdaq): 261 sor, utolsó 2026-12-04 záró 281.7500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR GOOGL (GOOGL, nasdaq): 261 sor, utolsó 2026-12-04 záró 285.3900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR GSPARK (GSPARK.BD, stockanalysis): 50 sor, utolsó 2026-12-03 záró 14.9500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR GSPARK (GSPARK.BD, stockanalysis): 50 sor, utolsó 2026-12-04 záró 14.6500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR HO (HO.PA, stockanalysis): 50 sor, utolsó 2026-12-04 záró 260.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 ISMÉTLŐDŐ IAG (nasdaq): ismétlődő OHLC (1): 2026-06-30 → kihagyva
 AR IAG (IAG, nasdaq): 260 sor, utolsó 2026-12-04 záró 18.4700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
@@ -120,4 +120,4 @@ SZEKTOR EXV2 (EXV2.DE, stockanalysis): 50 sor, utolsó 2026-12-04
 MAKRO MBB (MBB, nasdaq): 261 sor, utolsó 2026-12-04 záró 91.0300
 MAKRO IEF (IEF, nasdaq): 261 sor, utolsó 2026-12-04 záró 90.8800
 MAKRO IEI (IEI, nasdaq): 261 sor, utolsó 2026-12-04 záró 114.3600
-MAKRO MOVE (^MOVE, cnbc (2026-12-04T16:17:00.000-0500)): 1 sor, utolsó 2026-12-04 záró 90.4300
+MAKRO MOVE (^MOVE, cnbc (2026-12-04)): 1 sor, utolsó 2026-12-04 záró 90.4300
