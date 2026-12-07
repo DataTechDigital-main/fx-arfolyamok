@@ -1,0 +1,30 @@
+name: FX-tortenet-egyszeri
+# Egyszeri: EURHUF / USDHUF órás történeti adat 2015-01 → 2024-11-17 (Dukascopy, BID), csak kézi indításra.
+on:
+  workflow_dispatch:
+    inputs:
+      kezdo_ev:
+        description: "Kezdő év"
+        default: "2015"
+permissions:
+  contents: write
+jobs:
+  tortenet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Letöltés
+        run: python3 scripts/fx_tortenet.py "${{ github.event.inputs.kezdo_ev }}"
+      - name: Commit és push
+        run: |
+          git config user.name "fx-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add gepi/fx/*_tortenet.csv
+          if git diff --cached --quiet; then echo "nincs új adat"; exit 0; fi
+          git commit -q -m "gepi/fx: EURHUF/USDHUF órás történeti adat (Dukascopy, egyszeri)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
