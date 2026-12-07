@@ -1,6 +1,6 @@
-Utolsó futás: 2026-12-07 07:58 UTC (forrás: Dukascopy BID)
-OK   EURHUF 15m: fájl 31865→31865 sor
-OK   EURHUF 1h: fájl 7967→7967 sor
-OK   EURHUF 1d: fájl 533→533 sor
-     EURHUF: nincs új adat
-HIBA USDHUF: RuntimeError: https://datafeed.dukascopy.com/datafeed/USDHUF/2026/11/07/04h_ticks.bi5: 5 próbálkozás után sem sikerült
+Utolsó futás: 2026-12-07 08:26 UTC (forrás: Dukascopy BID)
+HIBA EURHUF: RuntimeError: https://datafeed.dukascopy.com/datafeed/EURHUF/2026/11/07/00h_ticks.bi5: 5 próbálkozás után sem sikerült
+OK   USDHUF 15m: fájl 46817→46821 sor
+OK   USDHUF 1h: fájl 11706→11707 sor
+OK   USDHUF 1d: fájl 642→642 sor
+     USDHUF: 0 lezárt nap + 480 mai perc; utolsó 2026-12-07 07:59 UTC close 340.257; visszatöltve eddig: 2026-12-06
