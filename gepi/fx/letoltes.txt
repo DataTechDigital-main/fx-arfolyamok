@@ -1,9 +1,9 @@
-Utolsó futás: 2026-12-10 09:31 UTC (forrás: Dukascopy BID)
-OK   EURHUF 15m: fájl 32037→32053 sor
-OK   EURHUF 1h: fájl 8010→8014 sor
-OK   EURHUF 1d: fájl 536→537 sor
-     EURHUF: 1 lezárt nap + 120 mai perc; utolsó 2026-12-10 08:59 UTC close 367.625; visszatöltve eddig: 2026-12-09
-OK   USDHUF 15m: fájl 47045→47089 sor
-OK   USDHUF 1h: fájl 11763→11774 sor
-OK   USDHUF 1d: fájl 644→645 sor
-     USDHUF: 1 lezárt nap + 540 mai perc; utolsó 2026-12-10 08:59 UTC close 338.760; visszatöltve eddig: 2026-12-09
+Utolsó futás: 2026-12-10 14:27 UTC (forrás: Dukascopy BID)
+OK   EURHUF 15m: fájl 32053→32073 sor
+OK   EURHUF 1h: fájl 8014→8019 sor
+OK   EURHUF 1d: fájl 537→537 sor
+     EURHUF: 0 lezárt nap + 420 mai perc; utolsó 2026-12-10 13:59 UTC close 367.654; visszatöltve eddig: 2026-12-09
+OK   USDHUF 15m: fájl 47089→47109 sor
+OK   USDHUF 1h: fájl 11774→11779 sor
+OK   USDHUF 1d: fájl 645→645 sor
+     USDHUF: 0 lezárt nap + 840 mai perc; utolsó 2026-12-10 13:59 UTC close 339.201; visszatöltve eddig: 2026-12-09
