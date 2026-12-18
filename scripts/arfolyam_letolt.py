@@ -8,7 +8,7 @@ Kimenet:
   gepi/bennfentes/openinsider_<ma>.csv   pénteken
   gepi/letoltes_<ma>.txt                 napló
 """
-import os, sys, re, glob, time, json, datetime as dt
+import os, sys, re, glob, time, json, signal, datetime as dt
 import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -19,6 +19,37 @@ USA_ETF = ["SPY", "XLK", "XLF", "XLE", "XLV", "XLI", "XLY", "XLP", "XLU", "XLB",
 MAKRO = [("MBB", True), ("IEF", True), ("IEI", True), ("^MOVE", False)]
 EU_ETF = ["EXSA", "EXV1", "EXH5", "EXH1", "EXV3", "EXV4", "EXH4", "EXV6", "EXV7", "EXV5", "EXH9", "EXI5", "EXV2"]
 log = []
+
+# 2026-12-18 (két egymás utáni futás 40 percnél kilőve, kimenet nélkül): időkeret + papíronkénti kemény plafon.
+# A requests timeout-ja csak a kapcsolódásra/olvasási szünetre vonatkozik, a csepegtetett választ nem korlátozza;
+# a SIGALRM papíronként legfeljebb PAPIR_MP másodpercet enged. Az időkeret (KERET_MP) letelte után a hátralévő
+# tételek kimaradnak, de a napló és a commit lefut (a workflow-plafon 40 perc).
+START = time.time()
+KERET_MP = int(os.environ.get("KERET_MP", "1950"))   # ~32,5 perc
+PAPIR_MP = int(os.environ.get("PAPIR_MP", "90"))
+
+
+class _Idotullepes(Exception):
+    pass
+
+
+def _riaszt(signum, frame):
+    raise _Idotullepes(f"papíronkénti plafon ({PAPIR_MP} s) túllépve")
+
+
+signal.signal(signal.SIGALRM, _riaszt)
+
+
+def _keret_lejart():
+    return time.time() - START > KERET_MP
+
+
+def _korlatos(f, *a, **k):
+    signal.alarm(PAPIR_MP)
+    try:
+        return f(*a, **k)
+    finally:
+        signal.alarm(0)
 
 
 def lista():
@@ -59,6 +90,7 @@ def stooq(sym):
 
 
 _YS = {"s": None, "crumb": None, "tiltva": None}
+_NQ = {"tiltva": None}
 # 2026-11-20 (Actions-perc takarékosság): a Yahoo a GitHub-gépeket 429-cel tiltja; papíronként 2 kérés + 2×3 s várakozás
 # ~110 papíron ~12–15 perc/futás volt. Az ELSŐ 429 után a futás hátralévő részében a Yahoo kimarad (a többi forrás jön).
 
@@ -120,8 +152,16 @@ def nasdaq(sym, eszkoz="stocks"):
     ma = dt.date.today()
     url = (f"https://api.nasdaq.com/api/quote/{sym}/historical?assetclass={eszkoz}"
            f"&fromdate={(ma - dt.timedelta(days=380)).isoformat()}&todate={ma.isoformat()}&limit=400")
+    if _NQ["tiltva"]:
+        raise RuntimeError(f"nasdaq kihagyva ebben a futásban ({_NQ['tiltva']})")
     h = dict(UA, Accept="application/json, text/plain, */*", Origin="https://www.nasdaq.com", Referer="https://www.nasdaq.com/")
-    r = requests.get(url, headers=h, timeout=30)
+    try:
+        r = requests.get(url, headers=h, timeout=(10, 20))
+    except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
+        # 2026-12-18: 56 nasdaq-timeout × 30 s ≈ 28 perc/futás → 40 perces korlát. Az ELSŐ időtúllépés után a futás
+        # hátralévő részében a nasdaq kimarad (a stockanalysis jön), mint a Yahoo 429-nél.
+        _NQ["tiltva"] = f"időtúllépés először: {sym}"
+        raise
     r.raise_for_status()
     rows = (((r.json() or {}).get("data") or {}).get("tradesTable") or {}).get("rows") or []
     sorok = []
@@ -137,10 +177,10 @@ def nasdaq(sym, eszkoz="stocks"):
 
 
 SA_TOZSDE = {".DE": "etr", ".PA": "epa", ".AS": "ams", ".VI": "vie", ".BD": "bud", ".HE": "hel", ".MI": "bit", ".L": "lon",
-             ".SS": "sha", ".T": "tyo"}   # F132 (11-07): sha/688825 (CXMT), tyo/285A (Kioxia) — a 10-20-i jelentés címei
+             ".SS": "sha", ".T": "tyo", ".TO": "tsx"}   # F132 (11-07): sha/688825 (CXMT), tyo/285A (Kioxia) — a 10-20-i jelentés címei
 
 
-SA_ALIAS = {"RICHT.BD": "RICHTER"}   # Yahoo-szimbólum → stockanalysis-ticker, ahol eltér
+SA_ALIAS = {"RICHT.BD": "RICHTER", "U-UN.TO": "U.UN"}   # 2026-12-18: Sprott Physical Uranium Trust (Toronto)   # Yahoo-szimbólum → stockanalysis-ticker, ahol eltér
 
 
 def stockanalysis(sym, lapok=6):
@@ -307,25 +347,33 @@ def openinsider(tickerek):
 
 def main():
     ok = hiba = 0
+    kihagyva = []
     for t, sym, us, ar, _ in lista():
         if not ar:
             continue
+        if _keret_lejart():
+            kihagyva.append(t); continue
         try:
-            sorok, forras, hibak = letolt(sym, us)
+            sorok, forras, hibak = _korlatos(letolt, sym, us)
             ir(os.path.join(ROOT, "gepi", f"{t}_ohlcv_{MA}_{'y' if len(sorok) >= 120 else 'p1'}.csv"), sorok)
             log.append(f"AR {t} ({sym}, {forras}): {len(sorok)} sor, utolsó {sorok[0][0]} záró {sorok[0][4]:.4f}"
                        + (f"  [előtte: {' | '.join(hibak)}]" if hibak else ""))
             ok += 1
-        except Exception as e:
+        except (Exception, _Idotullepes) as e:
             log.append(f"AR {t} ({sym}): HIBA {e}"); hiba += 1
+        print(log[-1], flush=True)
         time.sleep(0.7)
     for etf in USA_ETF + EU_ETF:
         sym = etf if etf in USA_ETF else etf + ".DE"
+        if _keret_lejart():
+            kihagyva.append(etf); continue
         try:
-            sorok, forras, hibak = letolt(sym, etf in USA_ETF, etf=True)
+            sorok, forras, hibak = _korlatos(letolt, sym, etf in USA_ETF, etf=True)
             ir(os.path.join(ROOT, "gepi", "szektor", f"{etf}_{MA}.csv"), sorok)
             log.append(f"SZEKTOR {etf} ({sym}, {forras}): {len(sorok)} sor, utolsó {sorok[0][0]}")
         except Exception as e:
+            log.append(f"SZEKTOR {etf} ({sym}): HIBA {e}")
+        except _Idotullepes as e:
             log.append(f"SZEKTOR {etf} ({sym}): HIBA {e}")
         time.sleep(0.7)
     os.makedirs(os.path.join(ROOT, "gepi", "makro", "napi"), exist_ok=True)
@@ -375,7 +423,9 @@ def main():
         except Exception as e:
             log.append(f"MAKRO {nev} ({sym}): HIBA {e}")
         time.sleep(0.7)
-    if "--bennfentes" in sys.argv:
+    if kihagyva:
+        log.append(f"IDŐKERET ({KERET_MP} s) lejárt — kihagyva {len(kihagyva)}: {' '.join(kihagyva)}")
+    if "--bennfentes" in sys.argv and not _keret_lejart():
         openinsider(sorted(t for t, _, us, _, b in lista() if us and b))
     log.insert(0, f"Letöltés {MA} (UTC) — árlap: {ok} ok, {hiba} hiba")
     with open(os.path.join(ROOT, "gepi", f"letoltes_{MA}.txt"), "w") as f:
