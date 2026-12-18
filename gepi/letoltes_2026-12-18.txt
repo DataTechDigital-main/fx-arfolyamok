@@ -1,92 +1,100 @@
-Letöltés 2026-12-18 (UTC) — árlap: 86 ok, 2 hiba
-AR AAPL (AAPL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 337.9200  [előtte: yahoo: yahoo AAPL: HTTP 429 'Too Many Requests\r\n' | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR ACHR (ACHR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 2.9200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR AEM (AEM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 168.3300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR AGNC (AGNC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 7.9200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR ALB (ALB, stockanalysis): 50 sor, utolsó 2026-12-18 záró 81.2600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+Letöltés 2026-12-18 (UTC) — árlap: 94 ok, 2 hiba
+AR AAPL (AAPL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 337.2500  [előtte: yahoo: yahoo AAPL: HTTP 429 'Too Many Requests\r\n' | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)]
+AR ACHR (ACHR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 2.9300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR AEM (AEM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 168.1400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR AGNC (AGNC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 7.9300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ALB (ALB, stockanalysis): 50 sor, utolsó 2026-12-18 záró 80.6300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR AMIXA (AMIXA.BD, stockanalysis): 50 sor, utolsó 2026-12-17 záró 162.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR AMZN (AMZN, stockanalysis): 50 sor, utolsó 2026-12-18 záró 266.0800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR AMZN (AMZN, stockanalysis): 50 sor, utolsó 2026-12-18 záró 265.4300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR ANY (ANY.BD, stockanalysis): 50 sor, utolsó 2026-12-18 záró 6100.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR ASML (ASML, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1427.2600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR ASTS (ASTS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 26.5800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR AVAV (AVAV, stockanalysis): 50 sor, utolsó 2026-12-18 záró 133.1700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR B (B, stockanalysis): 50 sor, utolsó 2026-12-18 záró 34.9500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR ASML (ASML, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1437.5300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ASTS (ASTS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 27.5500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR AVAV (AVAV, stockanalysis): 50 sor, utolsó 2026-12-18 záró 136.7700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR B (B, stockanalysis): 50 sor, utolsó 2026-12-18 záró 34.7700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR BG (BG.VI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 147.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR BLK (BLK, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1114.2500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR BLK (BLK, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1114.0500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR BNP (BNP.PA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 92.2900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR BRK-B (BRK-B, stockanalysis): 50 sor, utolsó 2026-12-18 záró 574.1000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR CCJ (CCJ, stockanalysis): 50 sor, utolsó 2026-12-18 záró 67.9300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR CCL (CCL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 31.4700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR CODI (CODI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 13.8400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR CRCL (CRCL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 45.8000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR BRK-B (BRK-B, stockanalysis): 50 sor, utolsó 2026-12-18 záró 573.8100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CCJ (CCJ, stockanalysis): 50 sor, utolsó 2026-12-18 záró 67.9400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CCL (CCL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 31.4500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CODI (CODI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 14.0500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CRCL (CRCL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 45.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR CXMT (688825.SS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 41.3800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR D00 (D00.DE): HIBA yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | stockanalysis: 404 Client Error: Not Found for url: https://stockanalysis.com/quote/etr/D00/history/ | stooq: stooq d00.de: nem CSV (JS-kihívás / HTML: '<!DOCTYPE html><html><head><meta charset')
-AR DEC (DEC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 12.5400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR DEC (DEC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 12.4800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR EBS (EBS.VI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 103.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR ETL (ETL.PA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1.7300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR EXL (EXL.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1.2000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR FCX (FCX, stockanalysis): 50 sor, utolsó 2026-12-18 záró 50.9800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR FIG (FIG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 14.5600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR FCX (FCX, stockanalysis): 50 sor, utolsó 2026-12-18 záró 50.8700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR FIG (FIG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 14.7100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR GOLD (GOLD.PA): HIBA yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | stockanalysis: 404 Client Error: Not Found for url: https://stockanalysis.com/quote/epa/GOLD/history/ | stooq: stooq gold.fr: nem CSV (JS-kihívás / HTML: '<!DOCTYPE html><html><head><meta charset')
-AR GOOG (GOOG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 277.8900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR GOOGL (GOOGL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 282.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR GOOG (GOOG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 278.6800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR GOOGL (GOOGL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 283.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR GSPARK (GSPARK.BD, stockanalysis): 50 sor, utolsó 2026-12-17 záró 14.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR HO (HO.PA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 268.7000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR IAG (IAG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 17.2700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR IBKR (IBKR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 81.7200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR IAG (IAG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 17.1800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR IBKR (IBKR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 81.2300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR ING (INGA.AS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 26.3800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR INTC (INTC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 58.1900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR INTC (INTC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 58.2500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR ISP (ISP.MI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 5.6100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR JEDI (JEDI.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 66.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR KHC (KHC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 23.5000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR KHC (KHC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 23.5900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR KIOXIA (285A.T, stockanalysis): 50 sor, utolsó 2026-12-18 záró 9623.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR KLAR (KLAR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 15.3600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR KTOS (KTOS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 33.0500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR LAC (LAC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1.0200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR LAR (LAR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 3.6700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR KLAR (KLAR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 15.4700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR KTOS (KTOS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 33.3100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR LAC (LAC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1.0400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR LAR (LAR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 3.6300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR LDO (LDO.MI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 56.9400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR LLY (LLY, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1315.2300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR LUNR (LUNR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 10.1500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR LLY (LLY, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1313.0400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR LUNR (LUNR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 10.5400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR MC (MC.PA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 368.0500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR META (META, stockanalysis): 50 sor, utolsó 2026-12-18 záró 714.5800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR META (META, stockanalysis): 50 sor, utolsó 2026-12-18 záró 714.3300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR MOL (MOL.BD, stockanalysis): 50 sor, utolsó 2026-12-18 záró 4786.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR MP (MP, stockanalysis): 50 sor, utolsó 2026-12-18 záró 34.5100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR MSTR (MSTR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 58.4500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR MP (MP, stockanalysis): 50 sor, utolsó 2026-12-18 záró 34.8300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR MSTR (MSTR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 58.7600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR MTEL (MTELEKOM.BD, stockanalysis): 50 sor, utolsó 2026-12-18 záró 2854.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR MU (MU, stockanalysis): 50 sor, utolsó 2026-12-18 záró 810.1000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR NCLH (NCLH, stockanalysis): 50 sor, utolsó 2026-12-18 záró 19.5000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR MU (MU, stockanalysis): 50 sor, utolsó 2026-12-18 záró 802.1900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NCLH (NCLH, stockanalysis): 50 sor, utolsó 2026-12-18 záró 19.5600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR NDA (NDA-FI.HE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 15.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR NEM (NEM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 106.2700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR NLOP (NLOP, stockanalysis): 50 sor, utolsó 2026-12-18 záró 6.5400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR NLY (NLY, stockanalysis): 50 sor, utolsó 2026-12-18 záró 17.5700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR NOG (NOG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 19.7200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR NOW (NOW, stockanalysis): 50 sor, utolsó 2026-12-18 záró 78.5400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR NVDA (NVDA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 138.8900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR NVO (NVO, stockanalysis): 50 sor, utolsó 2026-12-18 záró 38.7300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR ONDS (ONDS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 4.5500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR ORCL (ORCL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 120.0300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR NEM (NEM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 106.3500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NLOP (NLOP, stockanalysis): 50 sor, utolsó 2026-12-18 záró 6.5700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NLY (NLY, stockanalysis): 50 sor, utolsó 2026-12-18 záró 17.5800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NOG (NOG, stockanalysis): 50 sor, utolsó 2026-12-18 záró 19.6400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NOW (NOW, stockanalysis): 50 sor, utolsó 2026-12-18 záró 79.2900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NVDA (NVDA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 140.3300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NVO (NVO, stockanalysis): 50 sor, utolsó 2026-12-18 záró 38.5500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ONDS (ONDS, stockanalysis): 50 sor, utolsó 2026-12-18 záró 4.6200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ORCL (ORCL, stockanalysis): 50 sor, utolsó 2026-12-18 záró 121.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR OTP (OTP.BD, stockanalysis): 50 sor, utolsó 2026-12-18 záró 39300.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR RCAT (RCAT, stockanalysis): 50 sor, utolsó 2026-12-18 záró 2.3900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR RDW (RDW, stockanalysis): 50 sor, utolsó 2026-12-18 záró 6.3100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR RCAT (RCAT, stockanalysis): 50 sor, utolsó 2026-12-18 záró 2.4500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR RDW (RDW, stockanalysis): 50 sor, utolsó 2026-12-18 záró 6.4800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR RHM (RHM.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 776.4000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR RICHTER (RICHT.BD, stockanalysis): 50 sor, utolsó 2026-12-18 záró 15500.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR RIO (RIO, stockanalysis): 50 sor, utolsó 2026-12-18 záró 77.0600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR RKLB (RKLB, stockanalysis): 50 sor, utolsó 2026-12-18 záró 58.7300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR RIO (RIO, stockanalysis): 50 sor, utolsó 2026-12-18 záró 76.9600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR RKLB (RKLB, stockanalysis): 50 sor, utolsó 2026-12-18 záró 59.7500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR RNO (RNO.PA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 27.0600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR RWE (RWE.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 59.0400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR SAP (SAP, stockanalysis): 50 sor, utolsó 2026-12-18 záró 199.1100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR SAP (SAP, stockanalysis): 50 sor, utolsó 2026-12-18 záró 200.0700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR SHA (SHA0.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 5.0800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR SKHY (SKHY, stockanalysis): 50 sor, utolsó 2026-12-18 záró 131.8600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR SKM (SKM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 30.4300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
-AR SPIR (SPIR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 7.9700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR SKHY (SKHY, stockanalysis): 50 sor, utolsó 2026-12-18 záró 131.0700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SKM (SKM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 30.5100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SPIR (SPIR, stockanalysis): 50 sor, utolsó 2026-12-18 záró 8.1500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR SU (SU.PA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 230.8000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR SXRV (SXRV.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1490.4000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR UMAC (UMAC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 11.4800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR UMAC (UMAC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 11.5800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR VIE (VIE.PA, stockanalysis): 50 sor, utolsó 2026-12-18 záró 35.8600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR VNA (VNA.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 17.8000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR VZ (VZ, stockanalysis): 50 sor, utolsó 2026-12-18 záró 49.3900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR VZ (VZ, stockanalysis): 50 sor, utolsó 2026-12-18 záró 49.6400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR WIZZ (WIZZ.L, stockanalysis): 50 sor, utolsó 2026-12-18 záró 1102.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR ZIM (ZIM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 32.8800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)]
+AR ZIM (ZIM, stockanalysis): 50 sor, utolsó 2026-12-18 záró 32.8600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NXE (NXE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 7.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR UEC (UEC, stockanalysis): 50 sor, utolsó 2026-12-18 záró 5.6700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SPUT (U-UN.TO, stockanalysis): 50 sor, utolsó 2026-12-18 záró 25.4000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR URNU (URNU.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 16.4900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR NUKL (NUKL.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 36.6700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR ISPY (USPY.L, stockanalysis): 50 sor, utolsó 2026-12-18 záró 60.4000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR L0CK (L0CK.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 13.6600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR W1TB (W1TB.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 51.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 SZEKTOR SPY (SPY, stockanalysis): 50 sor, utolsó 2026-12-18
 SZEKTOR XLK (XLK, stockanalysis): 50 sor, utolsó 2026-12-18
 SZEKTOR XLF (XLF, stockanalysis): 50 sor, utolsó 2026-12-18
@@ -113,9 +121,9 @@ SZEKTOR EXH9 (EXH9.DE, stockanalysis): 50 sor, utolsó 2026-12-18
 SZEKTOR EXI5 (EXI5.DE, stockanalysis): 50 sor, utolsó 2026-12-18
 SZEKTOR EXV2 (EXV2.DE, stockanalysis): 50 sor, utolsó 2026-12-18
 MAKRO MBB (MBB, stockanalysis): 50 sor, utolsó 2026-12-18 záró 91.0200
-MAKRO IEF (IEF, stockanalysis): 50 sor, utolsó 2026-12-18 záró 90.9400
-MAKRO IEI (IEI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 114.3600
-MAKRO MOVE (^MOVE, cnbc (2026-12-18T14:02:00.000-0500)): 1 sor, utolsó 2026-12-18 záró 88.0400
+MAKRO IEF (IEF, stockanalysis): 50 sor, utolsó 2026-12-18 záró 90.9500
+MAKRO IEI (IEI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 114.3700
+MAKRO MOVE (^MOVE, cnbc (2026-12-18T15:17:00.000-0500)): 1 sor, utolsó 2026-12-18 záró 87.0400
 BENNFENTES ACHR: nincs ügylet / nincs tábla
 BENNFENTES AEM: nincs ügylet / nincs tábla
 BENNFENTES AGNC: 1 sor
@@ -144,6 +152,7 @@ BENNFENTES NLOP: nincs ügylet / nincs tábla
 BENNFENTES NLY: 1 sor
 BENNFENTES NOG: nincs ügylet / nincs tábla
 BENNFENTES NVO: nincs ügylet / nincs tábla
+BENNFENTES NXE: nincs ügylet / nincs tábla
 BENNFENTES ORCL: nincs ügylet / nincs tábla
 BENNFENTES PYPL: 5 sor
 BENNFENTES RCAT: 1 sor
@@ -154,6 +163,7 @@ BENNFENTES SAP: nincs ügylet / nincs tábla
 BENNFENTES SKHY: nincs ügylet / nincs tábla
 BENNFENTES SKM: nincs ügylet / nincs tábla
 BENNFENTES SPIR: 5 sor
+BENNFENTES UEC: 3 sor
 BENNFENTES VZ: 1 sor
 BENNFENTES XTND: nincs ügylet / nincs tábla
 BENNFENTES ZIM: 11 sor
