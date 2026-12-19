@@ -94,7 +94,7 @@ AR URNU (URNU.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 16.4400  [el
 AR NUKL (NUKL.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 36.7700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR ISPY (USPY.L, stockanalysis): 50 sor, utolsó 2026-12-18 záró 60.4000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR L0CK (L0CK.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 13.6600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
-AR W1TB (W1TB.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 51.6000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR W1TB (W1TB.DE, stockanalysis): 50 sor, utolsó 2026-12-18 záró 51.5400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 SZEKTOR SPY (SPY, stockanalysis): 50 sor, utolsó 2026-12-18
 SZEKTOR XLK (XLK, stockanalysis): 50 sor, utolsó 2026-12-18
 SZEKTOR XLF (XLF, stockanalysis): 50 sor, utolsó 2026-12-18
@@ -123,4 +123,4 @@ SZEKTOR EXV2 (EXV2.DE, stockanalysis): 50 sor, utolsó 2026-12-18
 MAKRO MBB (MBB, stockanalysis): 50 sor, utolsó 2026-12-18 záró 90.9900
 MAKRO IEF (IEF, stockanalysis): 50 sor, utolsó 2026-12-18 záró 90.9500
 MAKRO IEI (IEI, stockanalysis): 50 sor, utolsó 2026-12-18 záró 114.3300
-MAKRO MOVE (^MOVE, cnbc (2026-12-18T16:17:00.000-0500)): 1 sor, utolsó 2026-12-18 záró 87.0400
+MAKRO MOVE (^MOVE, cnbc (2026-12-18)): 1 sor, utolsó 2026-12-18 záró 87.0400
