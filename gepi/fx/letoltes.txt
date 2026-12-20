@@ -1,8 +1,5 @@
-Utolsó futás: 2026-12-20 10:46 UTC (forrás: Dukascopy BID)
-OK   EURHUF 15m: fájl 32465→32465 sor
-OK   EURHUF 1h: fájl 8117→8117 sor
-OK   EURHUF 1d: fájl 543→543 sor
-     EURHUF: nincs új adat
+Utolsó futás: 2026-12-20 16:06 UTC (forrás: Dukascopy BID)
+HIBA EURHUF: RuntimeError: https://datafeed.dukascopy.com/datafeed/EURHUF/2026/11/20/01h_ticks.bi5: 5 próbálkozás után sem sikerült
 OK   USDHUF 15m: fájl 47665→47665 sor
 OK   USDHUF 1h: fájl 11918→11918 sor
 OK   USDHUF 1d: fájl 652→652 sor
