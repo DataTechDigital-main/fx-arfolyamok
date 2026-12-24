@@ -1,0 +1,126 @@
+Letöltés 2026-12-24 (UTC) — árlap: 94 ok, 2 hiba
+AR AAPL (AAPL, stockanalysis): 50 sor, utolsó 2026-12-23 záró 342.4300  [előtte: yahoo: yahoo AAPL: HTTP 429 'Too Many Requests\r\n' | nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)]
+AR ACHR (ACHR, stockanalysis): 50 sor, utolsó 2026-12-23 záró 2.9300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR AEM (AEM, stockanalysis): 50 sor, utolsó 2026-12-23 záró 170.2600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR AGNC (AGNC, stockanalysis): 50 sor, utolsó 2026-12-23 záró 8.1100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ALB (ALB, stockanalysis): 50 sor, utolsó 2026-12-23 záró 82.5400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR AMIXA (AMIXA.BD, stockanalysis): 50 sor, utolsó 2026-12-23 záró 180.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR AMZN (AMZN, stockanalysis): 50 sor, utolsó 2026-12-23 záró 273.2400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ANY (ANY.BD, stockanalysis): 50 sor, utolsó 2026-12-23 záró 6050.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR ASML (ASML, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1365.0100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ASTS (ASTS, stockanalysis): 50 sor, utolsó 2026-12-23 záró 28.5600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR AVAV (AVAV, stockanalysis): 50 sor, utolsó 2026-12-23 záró 137.4700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR B (B, stockanalysis): 50 sor, utolsó 2026-12-23 záró 35.4300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR BG (BG.VI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 150.2000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR BLK (BLK, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1129.7200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR BNP (BNP.PA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 95.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR BRK-B (BRK-B, stockanalysis): 50 sor, utolsó 2026-12-23 záró 585.4200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CCJ (CCJ, stockanalysis): 50 sor, utolsó 2026-12-23 záró 67.7000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CCL (CCL, stockanalysis): 50 sor, utolsó 2026-12-23 záró 30.4000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CODI (CODI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 14.0600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CRCL (CRCL, stockanalysis): 50 sor, utolsó 2026-12-23 záró 46.8200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR CXMT (688825.SS, stockanalysis): 50 sor, utolsó 2026-12-24 záró 37.0900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR D00 (D00.DE): HIBA yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | stockanalysis: 404 Client Error: Not Found for url: https://stockanalysis.com/quote/etr/D00/history/ | stooq: stooq d00.de: nem CSV (JS-kihívás / HTML: '<!DOCTYPE html><html><head><meta charset')
+AR DEC (DEC, stockanalysis): 50 sor, utolsó 2026-12-23 záró 12.5300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR EBS (EBS.VI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 105.1000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR ETL (ETL.PA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1.8000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR EXL (EXL.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1.1700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR FCX (FCX, stockanalysis): 50 sor, utolsó 2026-12-23 záró 51.5300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR FIG (FIG, stockanalysis): 50 sor, utolsó 2026-12-23 záró 14.1100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR GOLD (GOLD.PA): HIBA yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | stockanalysis: 404 Client Error: Not Found for url: https://stockanalysis.com/quote/epa/GOLD/history/ | stooq: stooq gold.fr: nem CSV (JS-kihívás / HTML: '<!DOCTYPE html><html><head><meta charset')
+AR GOOG (GOOG, stockanalysis): 50 sor, utolsó 2026-12-23 záró 285.5000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR GOOGL (GOOGL, stockanalysis): 50 sor, utolsó 2026-12-23 záró 289.4200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR GSPARK (GSPARK.BD, stockanalysis): 50 sor, utolsó 2026-12-23 záró 14.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR HO (HO.PA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 283.2000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR IAG (IAG, stockanalysis): 50 sor, utolsó 2026-12-23 záró 17.3900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR IBKR (IBKR, stockanalysis): 50 sor, utolsó 2026-12-23 záró 82.1300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ING (INGA.AS, stockanalysis): 50 sor, utolsó 2026-12-23 záró 27.2900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR INTC (INTC, stockanalysis): 50 sor, utolsó 2026-12-23 záró 58.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ISP (ISP.MI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 5.7900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR JEDI (JEDI.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 67.8600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR KHC (KHC, stockanalysis): 50 sor, utolsó 2026-12-23 záró 23.9000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR KIOXIA (285A.T, stockanalysis): 50 sor, utolsó 2026-12-24 záró 8989.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR KLAR (KLAR, stockanalysis): 50 sor, utolsó 2026-12-23 záró 15.2200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR KTOS (KTOS, stockanalysis): 50 sor, utolsó 2026-12-23 záró 33.9000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR LAC (LAC, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1.1900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR LAR (LAR, stockanalysis): 50 sor, utolsó 2026-12-23 záró 3.7900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR LDO (LDO.MI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 61.2900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR LLY (LLY, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1329.2300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR LUNR (LUNR, stockanalysis): 50 sor, utolsó 2026-12-23 záró 10.1100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR MC (MC.PA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 372.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR META (META, stockanalysis): 50 sor, utolsó 2026-12-23 záró 730.2200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR MOL (MOL.BD, stockanalysis): 50 sor, utolsó 2026-12-23 záró 4870.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR MP (MP, stockanalysis): 50 sor, utolsó 2026-12-23 záró 40.0800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR MSTR (MSTR, stockanalysis): 50 sor, utolsó 2026-12-23 záró 61.4100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR MTEL (MTELEKOM.BD, stockanalysis): 50 sor, utolsó 2026-12-23 záró 2962.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR MU (MU, stockanalysis): 50 sor, utolsó 2026-12-23 záró 771.0300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NCLH (NCLH, stockanalysis): 50 sor, utolsó 2026-12-23 záró 18.4800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NDA (NDA-FI.HE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 15.9850  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR NEM (NEM, stockanalysis): 50 sor, utolsó 2026-12-23 záró 107.8000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NLOP (NLOP, stockanalysis): 50 sor, utolsó 2026-12-23 záró 6.8000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NLY (NLY, stockanalysis): 50 sor, utolsó 2026-12-23 záró 17.9900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NOG (NOG, stockanalysis): 50 sor, utolsó 2026-12-23 záró 20.3800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NOW (NOW, stockanalysis): 50 sor, utolsó 2026-12-23 záró 78.0800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NVDA (NVDA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 140.8100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NVO (NVO, stockanalysis): 50 sor, utolsó 2026-12-23 záró 39.2800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ONDS (ONDS, stockanalysis): 50 sor, utolsó 2026-12-23 záró 4.7000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR ORCL (ORCL, stockanalysis): 50 sor, utolsó 2026-12-23 záró 117.8200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR OTP (OTP.BD, stockanalysis): 50 sor, utolsó 2026-12-23 záró 39200.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR RCAT (RCAT, stockanalysis): 50 sor, utolsó 2026-12-23 záró 2.2600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR RDW (RDW, stockanalysis): 50 sor, utolsó 2026-12-23 záró 6.2800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR RHM (RHM.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 824.3000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR RICHTER (RICHT.BD, stockanalysis): 50 sor, utolsó 2026-12-23 záró 15210.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR RIO (RIO, stockanalysis): 50 sor, utolsó 2026-12-23 záró 78.2700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR RKLB (RKLB, stockanalysis): 50 sor, utolsó 2026-12-23 záró 57.4000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR RNO (RNO.PA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 28.6100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR RWE (RWE.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 60.5000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR SAP (SAP, stockanalysis): 50 sor, utolsó 2026-12-23 záró 202.5200  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SHA (SHA0.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 5.4500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR SKHY (SKHY, stockanalysis): 50 sor, utolsó 2026-12-23 záró 127.4900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SKM (SKM, stockanalysis): 50 sor, utolsó 2026-12-23 záró 30.5700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SPIR (SPIR, stockanalysis): 50 sor, utolsó 2026-12-23 záró 8.1400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SU (SU.PA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 235.8500  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR SXRV (SXRV.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1490.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR UMAC (UMAC, stockanalysis): 50 sor, utolsó 2026-12-23 záró 11.6300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR VIE (VIE.PA, stockanalysis): 50 sor, utolsó 2026-12-23 záró 35.9700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR VNA (VNA.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 17.9300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR VZ (VZ, stockanalysis): 50 sor, utolsó 2026-12-23 záró 50.8600  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR WIZZ (WIZZ.L, stockanalysis): 50 sor, utolsó 2026-12-23 záró 1116.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR ZIM (ZIM, stockanalysis): 50 sor, utolsó 2026-12-23 záró 33.6400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR NXE (NXE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 7.4300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR UEC (UEC, stockanalysis): 50 sor, utolsó 2026-12-23 záró 5.7800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
+AR SPUT (U-UN.TO, stockanalysis): 50 sor, utolsó 2026-12-23 záró 25.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR URNU (URNU.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 16.7100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR NUKL (NUKL.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 37.4300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR ISPY (USPY.L, stockanalysis): 50 sor, utolsó 2026-12-23 záró 61.1300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR L0CK (L0CK.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 13.6800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR W1TB (W1TB.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 52.0900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+SZEKTOR SPY (SPY, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLK (XLK, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLF (XLF, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLE (XLE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLV (XLV, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLI (XLI, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLY (XLY, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLP (XLP, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLU (XLU, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLB (XLB, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLRE (XLRE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR XLC (XLC, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXSA (EXSA.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXV1 (EXV1.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXH5 (EXH5.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXH1 (EXH1.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXV3 (EXV3.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXV4 (EXV4.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXH4 (EXH4.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXV6 (EXV6.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXV7 (EXV7.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXV5 (EXV5.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXH9 (EXH9.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXI5 (EXI5.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+SZEKTOR EXV2 (EXV2.DE, stockanalysis): 50 sor, utolsó 2026-12-23
+MAKRO MBB (MBB, stockanalysis): 50 sor, utolsó 2026-12-23 záró 90.8300
+MAKRO IEF (IEF, stockanalysis): 50 sor, utolsó 2026-12-23 záró 90.7500
+MAKRO IEI (IEI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 114.2000
+MAKRO MOVE (^MOVE, cnbc (2026-12-23T16:17:00.000-0500)): 1 sor, utolsó 2026-12-23 záró 85.0500
