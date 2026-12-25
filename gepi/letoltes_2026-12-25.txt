@@ -19,7 +19,7 @@ AR CCJ (CCJ, stockanalysis): 50 sor, utolsó 2026-12-24 záró 67.6500  [előtte
 AR CCL (CCL, stockanalysis): 50 sor, utolsó 2026-12-24 záró 30.5100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR CODI (CODI, stockanalysis): 50 sor, utolsó 2026-12-24 záró 13.8400  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR CRCL (CRCL, stockanalysis): 50 sor, utolsó 2026-12-24 záró 47.9100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
-AR CXMT (688825.SS, stockanalysis): 50 sor, utolsó 2026-12-25 záró 37.4100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR CXMT (688825.SS, stockanalysis): 50 sor, utolsó 2026-12-25 záró 36.9800  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR D00 (D00.DE): HIBA yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | stockanalysis: 404 Client Error: Not Found for url: https://stockanalysis.com/quote/etr/D00/history/ | stooq: stooq d00.de: nem CSV (JS-kihívás / HTML: '<!DOCTYPE html><html><head><meta charset')
 AR DEC (DEC, stockanalysis): 50 sor, utolsó 2026-12-24 záró 12.7700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR EBS (EBS.VI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 105.1000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
@@ -39,7 +39,7 @@ AR INTC (INTC, stockanalysis): 50 sor, utolsó 2026-12-24 záró 57.0700  [előt
 AR ISP (ISP.MI, stockanalysis): 50 sor, utolsó 2026-12-23 záró 5.7900  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR JEDI (JEDI.DE, stockanalysis): 50 sor, utolsó 2026-12-23 záró 68.1700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR KHC (KHC, stockanalysis): 50 sor, utolsó 2026-12-24 záró 24.5700  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
-AR KIOXIA (285A.T, stockanalysis): 50 sor, utolsó 2026-12-25 záró 8790.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
+AR KIOXIA (285A.T, stockanalysis): 50 sor, utolsó 2026-12-25 záró 8847.0000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL)]
 AR KLAR (KLAR, stockanalysis): 50 sor, utolsó 2026-12-24 záró 15.1000  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR KTOS (KTOS, stockanalysis): 50 sor, utolsó 2026-12-24 záró 33.6100  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
 AR LAC (LAC, stockanalysis): 50 sor, utolsó 2026-12-24 záró 1.2300  [előtte: yahoo: yahoo kihagyva ebben a futásban (429 először: AAPL) | nasdaq: nasdaq kihagyva ebben a futásban (időtúllépés először: AAPL)]
@@ -123,7 +123,7 @@ SZEKTOR EXV2 (EXV2.DE, stockanalysis): 50 sor, utolsó 2026-12-23
 MAKRO MBB (MBB, stockanalysis): 50 sor, utolsó 2026-12-24 záró 90.8500
 MAKRO IEF (IEF, stockanalysis): 50 sor, utolsó 2026-12-24 záró 90.7300
 MAKRO IEI (IEI, stockanalysis): 50 sor, utolsó 2026-12-24 záró 114.2400
-MAKRO MOVE (^MOVE, cnbc (2026-12-24T14:17:00.000-0500)): 1 sor, utolsó 2026-12-24 záró 82.7300
+MAKRO MOVE (^MOVE, cnbc (2026-12-24)): 1 sor, utolsó 2026-12-24 záró 82.7300
 BENNFENTES ACHR: nincs ügylet / nincs tábla
 BENNFENTES AEM: nincs ügylet / nincs tábla
 BENNFENTES AGNC: nincs ügylet / nincs tábla
@@ -137,7 +137,7 @@ BENNFENTES CODI: nincs ügylet / nincs tábla
 BENNFENTES CRCL: 6 sor
 BENNFENTES DEC: nincs ügylet / nincs tábla
 BENNFENTES FCX: nincs ügylet / nincs tábla
-BENNFENTES FIG: 6 sor
+BENNFENTES FIG: 5 sor
 BENNFENTES GOOGL: 1 sor
 BENNFENTES IAG: nincs ügylet / nincs tábla
 BENNFENTES KLAR: nincs ügylet / nincs tábla
@@ -158,12 +158,12 @@ BENNFENTES PYPL: 4 sor
 BENNFENTES RCAT: 1 sor
 BENNFENTES RDW: 1 sor
 BENNFENTES RIO: nincs ügylet / nincs tábla
-BENNFENTES RKLB: 9 sor
+BENNFENTES RKLB: 4 sor
 BENNFENTES SAP: nincs ügylet / nincs tábla
 BENNFENTES SKHY: nincs ügylet / nincs tábla
 BENNFENTES SKM: nincs ügylet / nincs tábla
 BENNFENTES SPIR: 1 sor
 BENNFENTES UEC: 4 sor
-BENNFENTES VZ: 1 sor
+BENNFENTES VZ: nincs ügylet / nincs tábla
 BENNFENTES XTND: nincs ügylet / nincs tábla
-BENNFENTES ZIM: 9 sor
+BENNFENTES ZIM: 3 sor
