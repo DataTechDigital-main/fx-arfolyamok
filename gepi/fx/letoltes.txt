@@ -1,4 +1,4 @@
-Utolsó futás: 2026-12-25 23:56 UTC (forrás: Dukascopy BID)
+Utolsó futás: 2026-12-27 05:36 UTC (forrás: Dukascopy BID)
 OK   EURHUF 15m: fájl 32705→32705 sor
 OK   EURHUF 1h: fájl 8177→8177 sor
 OK   EURHUF 1d: fájl 547→547 sor
