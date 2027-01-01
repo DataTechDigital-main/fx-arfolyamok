@@ -123,22 +123,22 @@ SZEKTOR EXV2 (EXV2.DE, stockanalysis): 50 sor, utolsó 2026-12-30
 MAKRO MBB (MBB, stockanalysis): 50 sor, utolsó 2026-12-31 záró 89.6100
 MAKRO IEF (IEF, stockanalysis): 50 sor, utolsó 2026-12-31 záró 89.6200
 MAKRO IEI (IEI, stockanalysis): 50 sor, utolsó 2026-12-31 záró 113.5100
-MAKRO MOVE (^MOVE, cnbc (2026-12-31T14:17:00.000-0500)): 1 sor, utolsó 2026-12-31 záró 100.2900
-BENNFENTES ACHR: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
-BENNFENTES AEM: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
-BENNFENTES AGNC: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
-BENNFENTES ALB: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
-BENNFENTES AMD: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Max retries exceeded with url: /screener?s=AMD&fd=30&cnt=100 (Caused by NewConnectionError("HTTPConnection(host='openinsider.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-BENNFENTES ASTS: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+MAKRO MOVE (^MOVE, cnbc (2026-12-31)): 1 sor, utolsó 2026-12-31 záró 100.2900
+BENNFENTES ACHR: 1 sor
+BENNFENTES AEM: nincs ügylet / nincs tábla
+BENNFENTES AGNC: nincs ügylet / nincs tábla
+BENNFENTES ALB: 1 sor
+BENNFENTES AMD: 3 sor
+BENNFENTES ASTS: nincs ügylet / nincs tábla
 BENNFENTES B: nincs ügylet / nincs tábla
-BENNFENTES BKSY: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES BKSY: 6 sor
 BENNFENTES CCJ: nincs ügylet / nincs tábla
 BENNFENTES CODI: nincs ügylet / nincs tábla
 BENNFENTES CRCL: 5 sor
 BENNFENTES DEC: nincs ügylet / nincs tábla
 BENNFENTES FCX: nincs ügylet / nincs tábla
 BENNFENTES FIG: 5 sor
-BENNFENTES GOOGL: 2 sor
+BENNFENTES GOOGL: 1 sor
 BENNFENTES IAG: nincs ügylet / nincs tábla
 BENNFENTES KLAR: nincs ügylet / nincs tábla
 BENNFENTES LAC: 1 sor
@@ -154,11 +154,11 @@ BENNFENTES NOG: nincs ügylet / nincs tábla
 BENNFENTES NVO: nincs ügylet / nincs tábla
 BENNFENTES NXE: nincs ügylet / nincs tábla
 BENNFENTES ORCL: nincs ügylet / nincs tábla
-BENNFENTES PYPL: 4 sor
+BENNFENTES PYPL: 3 sor
 BENNFENTES RCAT: 1 sor
 BENNFENTES RDW: 1 sor
 BENNFENTES RIO: nincs ügylet / nincs tábla
-BENNFENTES RKLB: 2 sor
+BENNFENTES RKLB: 1 sor
 BENNFENTES SAP: nincs ügylet / nincs tábla
 BENNFENTES SKHY: nincs ügylet / nincs tábla
 BENNFENTES SKM: nincs ügylet / nincs tábla
