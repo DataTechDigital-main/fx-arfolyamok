@@ -124,37 +124,37 @@ MAKRO MBB (MBB, stockanalysis): 50 sor, utolsó 2026-12-31 záró 89.6100
 MAKRO IEF (IEF, stockanalysis): 50 sor, utolsó 2026-12-31 záró 89.6200
 MAKRO IEI (IEI, stockanalysis): 50 sor, utolsó 2026-12-31 záró 113.5100
 MAKRO MOVE (^MOVE, cnbc (2026-12-31)): 1 sor, utolsó 2026-12-31 záró 100.2900
-BENNFENTES ACHR: 1 sor
-BENNFENTES AEM: nincs ügylet / nincs tábla
-BENNFENTES AGNC: nincs ügylet / nincs tábla
-BENNFENTES ALB: 1 sor
-BENNFENTES AMD: 3 sor
-BENNFENTES ASTS: nincs ügylet / nincs tábla
-BENNFENTES B: nincs ügylet / nincs tábla
-BENNFENTES BKSY: 6 sor
-BENNFENTES CCJ: nincs ügylet / nincs tábla
-BENNFENTES CODI: nincs ügylet / nincs tábla
-BENNFENTES CRCL: 5 sor
-BENNFENTES DEC: nincs ügylet / nincs tábla
-BENNFENTES FCX: nincs ügylet / nincs tábla
-BENNFENTES FIG: 5 sor
-BENNFENTES GOOGL: 1 sor
-BENNFENTES IAG: nincs ügylet / nincs tábla
-BENNFENTES KLAR: nincs ügylet / nincs tábla
-BENNFENTES LAC: 1 sor
-BENNFENTES LAR: nincs ügylet / nincs tábla
-BENNFENTES LLY: nincs ügylet / nincs tábla
-BENNFENTES LUNR: 1 sor
-BENNFENTES MSTR: 3 sor
-BENNFENTES MU: 2 sor
-BENNFENTES NEM: 3 sor
-BENNFENTES NLOP: nincs ügylet / nincs tábla
-BENNFENTES NLY: nincs ügylet / nincs tábla
-BENNFENTES NOG: nincs ügylet / nincs tábla
+BENNFENTES ACHR: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES AEM: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES AGNC: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES ALB: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES AMD: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES ASTS: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES B: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES BKSY: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES CCJ: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES CODI: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES CRCL: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES DEC: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES FCX: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES FIG: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES GOOGL: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES IAG: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES KLAR: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES LAC: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES LAR: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES LLY: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES LUNR: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES MSTR: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES MU: nincs ügylet / nincs tábla
+BENNFENTES NEM: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES NLOP: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES NLY: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES NOG: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
 BENNFENTES NVO: nincs ügylet / nincs tábla
-BENNFENTES NXE: nincs ügylet / nincs tábla
-BENNFENTES ORCL: nincs ügylet / nincs tábla
-BENNFENTES PYPL: 3 sor
+BENNFENTES NXE: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES ORCL: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES PYPL: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
 BENNFENTES RCAT: 1 sor
 BENNFENTES RDW: 1 sor
 BENNFENTES RIO: nincs ügylet / nincs tábla
@@ -165,5 +165,5 @@ BENNFENTES SKM: nincs ügylet / nincs tábla
 BENNFENTES SPIR: 1 sor
 BENNFENTES UEC: 4 sor
 BENNFENTES VZ: nincs ügylet / nincs tábla
-BENNFENTES XTND: nincs ügylet / nincs tábla
-BENNFENTES ZIM: 2 sor
+BENNFENTES XTND: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
+BENNFENTES ZIM: HIBA HTTPConnectionPool(host='openinsider.com', port=80): Read timed out. (read timeout=30)
